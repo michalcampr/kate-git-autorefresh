@@ -1,5 +1,10 @@
 # Git Auto Refresh (Kate)
 
+> **Moved to [kate-plugin-pack](https://github.com/michalcampr/kate-plugin-pack).** This plugin is
+> now developed and released there, together with the other Kate plugins. Its package replaces
+> this one: install it from the pack's Releases and apt removes the old package. This repository
+> is archived.
+
 A [Kate](https://kate-editor.org) plugin: the **Git panel refreshes itself** when files in the
 working tree change, for example when a terminal tool or another editor writes them.
 
