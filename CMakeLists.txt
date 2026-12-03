@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 project(kate-git-autorefresh
-    VERSION 0.0.0
+    VERSION 0.1.0
     DESCRIPTION "Kate plugin: the Git panel refreshes itself when files in the working tree change"
     HOMEPAGE_URL "https://github.com/michalcampr/kate-git-autorefresh"
     LANGUAGES CXX)
